@@ -33,7 +33,14 @@
 
 <img src="https://komarev.com/ghpvc/?username=KABI1212&label=PROFILE+VIEWS&color=D4AF37&style=flat-square" alt="Profile Views"/>
 &nbsp;
-<img src="https://img.shields.io/github/followers/KABI1212?label=FOLLOWERS&style=flat-square&color=C9CED6" alt="Followers"/>
+
+<a href="https://github.com/KABI1212">
+  <img
+    src="https://img.shields.io/github/followers/KABI1212?label=FOLLOWERS&style=flat-square&color=C9CED6&cacheSeconds=300"
+    alt="GitHub Followers"
+  />
+</a>
+
 
 <br/><br/>
 
