@@ -187,21 +187,6 @@
 
 <br/>
 
-<!-- GITHUB STATISTICS -->
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=KABI1212&show_icons=true&theme=dark&bg_color=0D1117&title_color=D4AF37&icon_color=D4AF37&text_color=FFFFFF&border_color=D4AF37"
-    width="48%"
-    alt="GitHub Statistics"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=KABI1212&layout=compact&theme=dark&bg_color=0D1117&title_color=D4AF37&text_color=FFFFFF&border_color=D4AF37"
-    width="48%"
-    alt="Top Languages"
-  />
-</p>
-
 <br/>
 
 <!-- GITHUB STREAK -->
@@ -215,31 +200,6 @@
 </p>
 
 <br/>
-
-<!-- GITHUB ACTIVITY GRAPH -->
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=KABI1212&bg_color=0D1117&color=D4AF37&line=D4AF37&point=FFFFFF&area=true&hide_border=true"
-    width="95%"
-    alt="GitHub Activity Graph"
-  />
-</p>
-
-<br/>
-
-<!-- CONTRIBUTION SNAKE -->
-
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/KABI1212/KABI1212/output/github-contribution-grid-snake-dark.svg"
-    width="95%"
-    alt="GitHub Contribution Snake"
-  />
-</p>
-
-<br/>
-
 <p align="center">
   <i>Building. Learning. Growing.</i>
 </p>
